@@ -10,4 +10,4 @@ public class CompanionApplication {
         // WebApplicationType.NONE 같은 설정 다 지우고, 이것만 남기세요!
         SpringApplication.run(CompanionApplication.class, args);
     }
-}
+} 
