@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: medicare-companion
+
+  datasource:
+    # [수정됨] Direct Connection(5432 포트)을 쓸 때는 유저 이름이 그냥 'postgres'여야 합니다.
+    url: jdbc:postgresql://aws-1-ap-south-1.pooler.supabase.com:5432/postgres
+    username: postgres.djgpczlrhuqcfztznagt
+    password: "0bHyyFyPB4LPlIqs" 
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect # 방언 명시 (에러 방지용)
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate 
+    show-sql: true       
+    properties:
+      hibernate:
+        format_sql: true
